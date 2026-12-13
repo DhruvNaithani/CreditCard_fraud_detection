@@ -1,0 +1,4 @@
+rule_name,flagged_count,true_positives,precision_pct,recall_pct
+Rule 1: Amount Outlier,235,221,94.04,74.66
+Rule 2: Velocity Check,135,58,42.96,19.59
+Rule 3: Midnight Anomaly,85,61,71.76,20.61

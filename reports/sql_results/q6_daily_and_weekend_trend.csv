@@ -1,0 +1,7 @@
+year,month,day_type,txn_count,total_volume,fraud_count,flagged_count,fraud_rate_pct
+2025,1,Weekday,2533,9140161.67,90,89,3.55
+2025,1,Weekend,900,4136945.55,48,50,5.33
+2025,2,Weekday,2233,7809522.03,56,87,2.51
+2025,2,Weekend,861,2700911.32,23,27,2.67
+2025,3,Weekday,2328,7215075.52,43,52,1.85
+2025,3,Weekend,1135,4405212.28,36,39,3.17

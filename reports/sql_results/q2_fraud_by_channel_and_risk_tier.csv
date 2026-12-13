@@ -1,0 +1,16 @@
+channel,risk_tier,txn_count,total_amount,fraud_count,fraud_rate_pct,flagged_count,segment_risk_status
+Online,Medium,521,2417474.71,41,7.87,39,Critical Risk
+Online,Low,1543,7186921.29,112,7.26,118,Critical Risk
+Online,High,551,2699040.16,38,6.9,39,Critical Risk
+Unknown,Medium,18,96076.07,1,5.56,1,Critical Risk
+Contactless,High,450,2034278.16,12,2.67,15,Elevated Risk
+Contactless,Low,1408,4786291.63,24,1.7,33,Normal Risk
+ATM,Medium,547,1799685.56,9,1.65,16,Normal Risk
+Unknown,Low,66,123883.2,1,1.52,0,Normal Risk
+ATM,High,484,1400836.41,7,1.45,9,Normal Risk
+POS,High,496,1641943.55,7,1.41,11,Normal Risk
+POS,Medium,518,1591668.26,7,1.35,10,Normal Risk
+POS,Low,1422,4096143.97,17,1.2,24,Normal Risk
+Contactless,Medium,559,1699843.12,6,1.07,10,Normal Risk
+ATM,Low,1392,3806953.15,14,1.01,19,Normal Risk
+Unknown,High,15,26789.13,0,0.0,0,Normal Risk

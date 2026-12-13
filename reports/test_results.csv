@@ -1,0 +1,21 @@
+test_id,test_name,category,status,expected,actual,details
+T01,Unique PK: dim_cards.card_id,Duplicate Keys,PASS,0 duplicates,0 duplicates,Checked 200 rows on card_id
+T02,Unique PK: dim_merchants.merchant_id,Duplicate Keys,PASS,0 duplicates,0 duplicates,Checked 60 rows on merchant_id
+T03,Unique PK: dim_date.date_key,Duplicate Keys,PASS,0 duplicates,0 duplicates,Checked 90 rows on date_key
+T04,Unique PK: fact_transactions.transaction_id,Duplicate Keys,PASS,0 duplicates,0 duplicates,"Checked 9,990 rows on transaction_id"
+T05,No nulls in dim_cards,Missing Fields,PASS,0 nulls,0 nulls,Checked 6 required columns
+T06,No nulls in dim_merchants,Missing Fields,PASS,0 nulls,0 nulls,Checked 5 required columns
+T07,No nulls in dim_date,Missing Fields,PASS,0 nulls,0 nulls,Checked 6 required columns
+T08,No nulls in fact_transactions,Missing Fields,PASS,0 nulls,0 nulls,Checked 13 required columns
+T09,Valid range: fact_transactions.amount > 0,Value Ranges,PASS,0 rows <= 0,0 rows <= 0,Verified positive transaction amounts
+T10,Valid range: dim_cards.credit_limit > 0,Value Ranges,PASS,0 rows <= 0,0 rows <= 0,Verified positive card credit limits
+T11,Valid domain: fact_transactions.channel,Value Ranges,PASS,0 invalid,0 invalid,"Allowed: ['ATM', 'Contactless', 'Online', 'POS', 'Unknown']"
+T12,Valid domain: dim_merchants.risk_tier,Value Ranges,PASS,0 invalid,0 invalid,"Allowed: ['High', 'Low', 'Medium']"
+T13,Valid binary flags (0/1) in fact_transactions,Value Ranges,PASS,0 invalid,0 invalid,Checked 5 flag columns
+T14,Reconcile row count (Python == SQL),Python vs SQL,PASS,9990,9990,fact_transactions row count match
+T15,Reconcile total amount (Python == SQL),Python vs SQL,PASS,35407828.37,35407828.37,Total transaction volume match
+T16,Reconcile labelled fraud count (Python == SQL),Python vs SQL,PASS,296,296,Total is_fraud count match
+T17,Reconcile rule-flagged count (Python == SQL),Python vs SQL,PASS,344,344,Total any_rule_flagged count match
+T18,FK integrity: fact.card_id in dim_cards,Referential Integrity,PASS,0 orphans,0 orphans,Checked all fact card_id keys
+T19,FK integrity: fact.merchant_id in dim_merchants,Referential Integrity,PASS,0 orphans,0 orphans,Checked all fact merchant_id keys
+T20,FK integrity: fact.date_key in dim_date,Referential Integrity,PASS,0 orphans,0 orphans,Checked all fact date_key values

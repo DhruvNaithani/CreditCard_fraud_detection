@@ -1,0 +1,11 @@
+merchant_id,merchant_name,merchant_category,city,risk_tier,total_txns,fraud_txns,fraud_rate_pct,fraud_amount_exposure
+MERCH_043,Merchant_043_ELEC,Electronics,Pune,Low,199,10,5.03,584114.64
+MERCH_042,Merchant_042_Dini,Dining,Delhi,Low,196,9,4.59,362843.37
+MERCH_008,Merchant_008_Groc,Grocery,Bengaluru,High,163,8,4.91,497334.08
+MERCH_049,Merchant_049_Dini,Dining,Delhi,Medium,157,8,5.1,476516.06
+MERCH_053,Merchant_053_Trav,Travel,Chennai,Low,170,8,4.71,386043.69
+MERCH_038,Merchant_038_Reta,Retail,Mumbai,Medium,165,8,4.85,377185.83
+MERCH_016,Merchant_016_Reta,Retail,Hyderabad,Medium,187,8,4.28,367301.06
+MERCH_040,Merchant_040_Trav,Travel,Bengaluru,Low,154,7,4.55,576168.71
+MERCH_027,Merchant_027_Dini,Dining,Chennai,Low,168,7,4.17,398190.53
+MERCH_046,Merchant_046_RETA,Retail,Bengaluru,High,162,7,4.32,385496.3

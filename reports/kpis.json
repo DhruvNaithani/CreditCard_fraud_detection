@@ -1,0 +1,221 @@
+{
+  "project": "Credit Card Transaction and Fraud Pattern Analysis",
+  "overall_kpis": {
+    "total_transactions": 9990.0,
+    "labelled_fraud_count": 296.0,
+    "fraud_rate_pct": 2.96,
+    "flagged_count": 344.0,
+    "true_positives": 258.0,
+    "false_positives": 86.0,
+    "false_negatives": 38.0,
+    "precision_pct": 75.0,
+    "recall_pct": 87.16,
+    "total_volume_inr": 35407828.37,
+    "fraud_exposure_inr": 15504989.31
+  },
+  "rule_performance": [
+    {
+      "rule_name": "Rule 1: Amount Outlier",
+      "flagged_count": 235,
+      "true_positives": 221,
+      "precision_pct": 94.04,
+      "recall_pct": 74.66
+    },
+    {
+      "rule_name": "Rule 2: Velocity Check",
+      "flagged_count": 135,
+      "true_positives": 58,
+      "precision_pct": 42.96,
+      "recall_pct": 19.59
+    },
+    {
+      "rule_name": "Rule 3: Midnight Anomaly",
+      "flagged_count": 85,
+      "true_positives": 61,
+      "precision_pct": 71.76,
+      "recall_pct": 20.61
+    }
+  ],
+  "midnight_vs_regular": [
+    {
+      "time_window": "Midnight Window (23:55-00:05)",
+      "txn_count": 145,
+      "avg_amount": 13280.87,
+      "labelled_fraud": 61,
+      "fraud_rate_pct": 42.07,
+      "midnight_rule_flagged": 85
+    },
+    {
+      "time_window": "Regular Hours",
+      "txn_count": 9845,
+      "avg_amount": 3400.92,
+      "labelled_fraud": 235,
+      "fraud_rate_pct": 2.39,
+      "midnight_rule_flagged": 0
+    }
+  ],
+  "top_risk_segments": [
+    {
+      "channel": "Online",
+      "risk_tier": "Medium",
+      "txn_count": 521,
+      "total_amount": 2417474.71,
+      "fraud_count": 41,
+      "fraud_rate_pct": 7.87,
+      "flagged_count": 39,
+      "segment_risk_status": "Critical Risk"
+    },
+    {
+      "channel": "Online",
+      "risk_tier": "Low",
+      "txn_count": 1543,
+      "total_amount": 7186921.29,
+      "fraud_count": 112,
+      "fraud_rate_pct": 7.26,
+      "flagged_count": 118,
+      "segment_risk_status": "Critical Risk"
+    },
+    {
+      "channel": "Online",
+      "risk_tier": "High",
+      "txn_count": 551,
+      "total_amount": 2699040.16,
+      "fraud_count": 38,
+      "fraud_rate_pct": 6.9,
+      "flagged_count": 39,
+      "segment_risk_status": "Critical Risk"
+    },
+    {
+      "channel": "Unknown",
+      "risk_tier": "Medium",
+      "txn_count": 18,
+      "total_amount": 96076.07,
+      "fraud_count": 1,
+      "fraud_rate_pct": 5.56,
+      "flagged_count": 1,
+      "segment_risk_status": "Critical Risk"
+    },
+    {
+      "channel": "Contactless",
+      "risk_tier": "High",
+      "txn_count": 450,
+      "total_amount": 2034278.16,
+      "fraud_count": 12,
+      "fraud_rate_pct": 2.67,
+      "flagged_count": 15,
+      "segment_risk_status": "Elevated Risk"
+    }
+  ],
+  "top_merchants_by_fraud": [
+    {
+      "merchant_id": "MERCH_043",
+      "merchant_name": "Merchant_043_ELEC",
+      "merchant_category": "Electronics",
+      "city": "Pune",
+      "risk_tier": "Low",
+      "total_txns": 199,
+      "fraud_txns": 10,
+      "fraud_rate_pct": 5.03,
+      "fraud_amount_exposure": 584114.64
+    },
+    {
+      "merchant_id": "MERCH_042",
+      "merchant_name": "Merchant_042_Dini",
+      "merchant_category": "Dining",
+      "city": "Delhi",
+      "risk_tier": "Low",
+      "total_txns": 196,
+      "fraud_txns": 9,
+      "fraud_rate_pct": 4.59,
+      "fraud_amount_exposure": 362843.37
+    },
+    {
+      "merchant_id": "MERCH_008",
+      "merchant_name": "Merchant_008_Groc",
+      "merchant_category": "Grocery",
+      "city": "Bengaluru",
+      "risk_tier": "High",
+      "total_txns": 163,
+      "fraud_txns": 8,
+      "fraud_rate_pct": 4.91,
+      "fraud_amount_exposure": 497334.08
+    },
+    {
+      "merchant_id": "MERCH_049",
+      "merchant_name": "Merchant_049_Dini",
+      "merchant_category": "Dining",
+      "city": "Delhi",
+      "risk_tier": "Medium",
+      "total_txns": 157,
+      "fraud_txns": 8,
+      "fraud_rate_pct": 5.1,
+      "fraud_amount_exposure": 476516.06
+    },
+    {
+      "merchant_id": "MERCH_053",
+      "merchant_name": "Merchant_053_Trav",
+      "merchant_category": "Travel",
+      "city": "Chennai",
+      "risk_tier": "Low",
+      "total_txns": 170,
+      "fraud_txns": 8,
+      "fraud_rate_pct": 4.71,
+      "fraud_amount_exposure": 386043.69
+    },
+    {
+      "merchant_id": "MERCH_038",
+      "merchant_name": "Merchant_038_Reta",
+      "merchant_category": "Retail",
+      "city": "Mumbai",
+      "risk_tier": "Medium",
+      "total_txns": 165,
+      "fraud_txns": 8,
+      "fraud_rate_pct": 4.85,
+      "fraud_amount_exposure": 377185.83
+    },
+    {
+      "merchant_id": "MERCH_016",
+      "merchant_name": "Merchant_016_Reta",
+      "merchant_category": "Retail",
+      "city": "Hyderabad",
+      "risk_tier": "Medium",
+      "total_txns": 187,
+      "fraud_txns": 8,
+      "fraud_rate_pct": 4.28,
+      "fraud_amount_exposure": 367301.06
+    },
+    {
+      "merchant_id": "MERCH_040",
+      "merchant_name": "Merchant_040_Trav",
+      "merchant_category": "Travel",
+      "city": "Bengaluru",
+      "risk_tier": "Low",
+      "total_txns": 154,
+      "fraud_txns": 7,
+      "fraud_rate_pct": 4.55,
+      "fraud_amount_exposure": 576168.71
+    },
+    {
+      "merchant_id": "MERCH_027",
+      "merchant_name": "Merchant_027_Dini",
+      "merchant_category": "Dining",
+      "city": "Chennai",
+      "risk_tier": "Low",
+      "total_txns": 168,
+      "fraud_txns": 7,
+      "fraud_rate_pct": 4.17,
+      "fraud_amount_exposure": 398190.53
+    },
+    {
+      "merchant_id": "MERCH_046",
+      "merchant_name": "Merchant_046_RETA",
+      "merchant_category": "Retail",
+      "city": "Bengaluru",
+      "risk_tier": "High",
+      "total_txns": 162,
+      "fraud_txns": 7,
+      "fraud_rate_pct": 4.32,
+      "fraud_amount_exposure": 385496.3
+    }
+  ]
+}

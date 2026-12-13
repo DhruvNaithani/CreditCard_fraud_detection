@@ -1,0 +1,2 @@
+total_transactions,labelled_fraud_count,fraud_rate_pct,flagged_count,true_positives,false_positives,false_negatives,precision_pct,recall_pct
+9990,296,2.96,344,258,86,38,75.0,87.16

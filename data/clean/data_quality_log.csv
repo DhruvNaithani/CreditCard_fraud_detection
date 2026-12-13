@@ -1,0 +1,9 @@
+step_order,table_name,issue_type,column_name,rows_affected,action_taken,details
+1,dim_cards,invalid_credit_limit,credit_limit,1,Imputed with median valid limit (150000.00),Replaced missing or non-positive credit_limit values
+2,dim_cards,missing_value,home_city,1,Imputed with 'Unknown',Filled missing home_city values
+3,dim_merchants,inconsistent_text_casing_whitespace,merchant_category,9,Trimmed whitespace and applied Title Case,Standardized merchant_category in 9 rows
+4,fact_transactions,exact_duplicate_rows,ALL,150,Dropped exact duplicate rows (keep='first'),Removed 150 exact duplicate records
+5,fact_transactions,missing_value,amount,50,Dropped rows with missing amount,Excluded records with null transaction amount to preserve CHECK (amount > 0)
+6,fact_transactions,invalid_nonpositive_amount,amount,40,Dropped rows with amount <= 0,Excluded negative or zero amounts to preserve CHECK (amount > 0)
+7,fact_transactions,missing_value,channel,99,Imputed with 'Unknown',Replaced missing channel values with 'Unknown'
+8,fact_transactions,inconsistent_text_casing_whitespace,channel,944,Trimmed whitespace and mapped to canonical channel names,Normalized channel labels in 944 rows
